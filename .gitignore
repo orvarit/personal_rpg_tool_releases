@@ -1,0 +1,15 @@
+# Este repositório é público: nada do que é do usuário pode entrar aqui.
+saves/
+projects/
+encounters/
+notes/
+prt_update/
+*.rpgsession
+*.rpgset
+
+# Os pacotes vão só nas releases, e o código-fonte não é público
+prt/
+*.zip
+*.exe
+*.dll
+*.cix
