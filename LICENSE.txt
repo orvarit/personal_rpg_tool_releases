@@ -1,0 +1,45 @@
+PERSONAL RPG TOOL (PRT) - LICENÇA DE USO
+========================================
+
+Copyright (C) 2026 TechTales Entertainment. Todos os direitos reservados.
+
+O Personal RPG Tool (PRT) é um programa gratuito e de código fechado. Esta
+licença permite usar o programa, mas não transfere a propriedade dele.
+
+1. O QUE É PERMITIDO
+   Você pode baixar, instalar, copiar para seus próprios dispositivos e usar o
+   programa, sem pagar nada, para fins pessoais e não comerciais, como preparar
+   e conduzir suas sessões de RPG de mesa. Você pode compartilhar o endereço
+   oficial de download.
+
+2. O QUE NÃO É PERMITIDO
+   Sem autorização prévia e por escrito da TechTales Entertainment, é proibido:
+   a) redistribuir, hospedar em outro lugar, vender, alugar ou sublicenciar o
+      programa;
+   b) modificar o programa ou criar obras derivadas dele;
+   c) fazer engenharia reversa, descompilar ou desmontar o programa, exceto
+      quando a lei permitir isso apesar desta restrição;
+   d) extrair ou reutilizar os sons e o código próprios do programa;
+   e) remover avisos de direitos autorais ou esta licença.
+
+3. SEU CONTEÚDO
+   Fichas, anotações, sessões, encontros, regras e outros arquivos que você
+   criar, adicionar ou abrir no programa pertencem a você ou a seus respectivos
+   donos. A TechTales Entertainment não reivindica nenhum direito sobre eles.
+
+4. COMPONENTES DE TERCEIROS
+   O programa inclui componentes de terceiros, que pertencem aos respectivos
+   autores e seguem as próprias licenças. Os avisos desses componentes
+   acompanham o programa. Nada nesta licença limita os direitos concedidos por
+   essas licenças.
+
+5. SEM GARANTIA
+   O programa é fornecido "como está", sem garantias de qualquer tipo, expressas
+   ou implícitas. Na medida permitida pela lei, a TechTales Entertainment não se
+   responsabiliza por danos ou perda de dados causados pelo uso do programa.
+
+6. TÉRMINO
+   Esta licença termina se você descumprir os termos acima. Nesse caso, pare de
+   usar o programa e apague suas cópias. Seu conteúdo continua sendo seu.
+
+Contato: TechTales Entertainment - techtales.com.br
