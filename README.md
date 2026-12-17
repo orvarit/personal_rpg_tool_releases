@@ -1,6 +1,6 @@
 # Personal RPG Tool (PRT)
 
-**Fichas, dados e anotações de RPG de mesa em um programa só, feito para ser usado com leitor de tela.**
+**Menos burocracia e mais jogo: fichas, dados e anotações de RPG de mesa em um programa só, para mestres e jogadores, feito para ser usado com leitor de tela.**
 
 [**Baixar a versão mais recente**](https://github.com/orvarit/personal_rpg_tool_releases/releases/latest) · [Relatar um problema](https://github.com/orvarit/personal_rpg_tool_releases/issues) · [Licença](LICENSE.txt)
 
@@ -8,46 +8,59 @@ Gratuito, em português, para Windows de 64 bits. Não precisa de instalação.
 
 ## O que é
 
-O Personal RPG Tool guarda suas fichas como textos simples e deixa você navegar, editar e fazer contas nelas com poucas teclas, no meio da sessão. Ele serve para qualquer sistema de RPG, porque a ficha é sua: você escreve as linhas do jeito que quiser.
+Gerenciar uma sessão de RPG tem muita burocracia, principalmente no combate: anotar dano, lembrar a vida de cada monstro, achar uma linha no meio da ficha, rolar e somar dados. O Personal RPG Tool existe para deixar tudo isso o mais fácil possível, com poucas teclas e sem tirar você do jogo.
 
-Tudo é feito pelo teclado, e cada ação é falada pelo leitor de tela.
+Ele é **tanto para mestres quanto para jogadores**, com recursos para os dois. Serve para qualquer sistema de RPG, porque as fichas são textos simples: você escreve as linhas do jeito que quiser.
 
-## Para quem é
+O programa foi pensado para o leitor de tela desde o começo. Tudo é feito pelo teclado, e cada ação é falada.
 
-- **Mestres** que precisam cuidar de vários personagens, NPCs e monstros ao mesmo tempo.
-- **Jogadores** que querem a ficha, os dados e o diário da campanha no mesmo lugar.
-- **Pessoas cegas ou com baixa visão** que jogam RPG de mesa e querem uma ferramenta pensada para o leitor de tela desde o começo.
+## Para mestres
 
-## Recursos
+- **Um monstro, várias cópias.** Vai colocar cinco guardas na luta? Abra a ficha do Guarda e aperte Alt + Seta Cima para cada cópia. O programa cria Guarda 2, Guarda 3 e assim por diante, e você controla a vida e os recursos de cada um separadamente. Quando um cair, Alt + Seta Baixo tira a cópia da mesa. A ficha original não muda.
+- **Todo o combate aberto ao mesmo tempo.** Personagens, NPCs e monstros ficam em guias, e Alt + Setas Esquerda e Direita passa de um para o outro.
+- **Dano e cura na hora.** Na linha da vida, aperte Menos, digite o dano e confirme. O programa faz a conta e fala o resultado.
+- **Iniciativa e notas rápidas.** Alt + N cria uma ficha nova na hora, boa para a ordem de iniciativa.
+- **Encontros prontos.** Salve todas as fichas abertas em um conjunto, com o nome do RPG, da sessão ou do encontro. Depois, abra tudo de uma vez, com as cópias e na mesma ordem.
 
-### Fichas
+## Para jogadores
 
-- Várias fichas abertas ao mesmo tempo, em guias, com troca rápida por Alt + Setas.
-- Edição linha por linha: inserir, selecionar, copiar, recortar, colar e remover.
-- Desfazer, com até 50 alterações por ficha.
-- Contas direto nos números da linha, para dano, cura e recursos. Aceita expressões como `100/2` e números como `6.320`.
-- Cópias numeradas de uma ficha, para montar um grupo de inimigos em segundos.
-- Busca por palavras dentro da ficha.
-- Conjuntos de fichas: salve todas as fichas abertas em uma pasta com o nome do RPG, do personagem ou da sessão, e abra tudo de uma vez depois.
-- Abre arquivos `.txt` comuns, um por um ou uma pasta inteira.
+- **Sua ficha sempre à mão.** Abra, leia e edite linha por linha. A barra de espaço busca uma palavra na ficha e leva você direto até ela, seja uma magia, uma perícia ou um item.
+- **Vida, magias e recursos sem conta de cabeça.** Some, subtraia ou troque qualquer número da linha com uma tecla.
+- **Vários personagens.** Se você joga com mais de um, guarde todos em um conjunto de fichas e abra juntos.
+- **Textos longos sem sofrimento.** Cole descrições inteiras de magias e habilidades, e selecione, copie ou mova várias linhas de uma vez.
+- **Diário da campanha.** Anote missões, nomes e pistas na guia Anotações, sem misturar com a ficha.
+
+## Ferramentas para todos
 
 ### Dados
 
 - Rolagem de d4, d6, d8, d10, d12, d20 e d100, com até 100 dados de uma vez e modificador.
 - Campo para digitar a rolagem inteira, como `14d12+24` ou `2d6+1d4+3`.
+- Resultado falado com o total e o valor de cada dado. Acima de 20 dados, fala o total e quantos foram somados.
 - Um som para cada dado, espalhados da esquerda para a direita.
-- Resultado falado com o total e o valor de cada dado.
 - Histórico das últimas 50 rolagens.
+
+### Matemática rápida
+
+- As teclas Mais, Menos e Igual somam, subtraem ou trocam um número direto na linha.
+- Se a linha tiver mais de um número, o programa pergunta qual você quer mudar.
+- Aceita expressões, como `100/2`, decimais, como `2,5`, e números grandes, como `6.320`.
 
 ### Anotações
 
-- Anotações curtas ou longas, para diário de campanha, missões, nomes e o que você não quiser esquecer.
-- Conjuntos de anotações com o nome que você escolher, cada um em um arquivo de texto que abre em qualquer editor.
+- Anotações curtas ou longas, em conjuntos com o nome que você escolher, como "Quest da torre" ou "Receita do bolo de arroz".
+- Cada conjunto é um arquivo de texto comum, que abre em qualquer editor.
 
-### No programa todo
+### Edição e arquivos
+
+- Inserir, selecionar, copiar, recortar, colar e remover linhas.
+- Desfazer, com até 50 alterações por ficha e por conjunto de anotações.
+- Abre arquivos `.txt` comuns, um por um ou uma pasta inteira.
+- Aviso antes de fechar se houver algo não salvo.
+
+### Programa
 
 - Ajuda completa no F1, com cada comando explicado linha por linha.
-- Aviso antes de fechar se houver algo não salvo.
 - Atualização automática: o programa avisa quando há versão nova, mostra as novidades, baixa e instala sozinho.
 - Seus arquivos ficam na pasta do programa, que pode ser levada em um pendrive.
 
@@ -68,6 +81,9 @@ Na primeira vez, o Windows pode avisar que não conhece o programa. Para abrir, 
 | Ctrl + O | Abre uma ficha de um arquivo `.txt` |
 | Alt + N | Cria uma ficha, ou um conjunto na guia Anotações |
 | Setas Cima e Baixo | Passa pelas linhas da ficha |
+| Alt + Setas Esquerda e Direita | Troca de ficha, ou de conjunto na guia Anotações |
+| Alt + Seta Cima | Cria uma cópia numerada da ficha |
+| Espaço | Busca uma palavra na ficha |
 | Enter | Edita a linha, ou rola os dados na guia Dados |
 | Mais, Menos e Igual | Soma, subtrai ou troca um número da linha |
 | Ctrl + S | Salva |
