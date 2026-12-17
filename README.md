@@ -1,6 +1,6 @@
 # Personal RPG Tool (PRT)
 
-**Menos burocracia e mais jogo: fichas, dados, anotações e calculadora para RPG de mesa em um programa só, para mestres e jogadores, feito para ser usado com leitor de tela.**
+**Menos burocracia e mais jogo: fichas, dados, iniciativas, anotações e calculadora para RPG de mesa em um programa só, para mestres e jogadores, feito para ser usado com leitor de tela.**
 
 [**Baixar a versão mais recente**](https://github.com/orvarit/personal_rpg_tool_releases/releases/latest) · [Relatar um problema](https://github.com/orvarit/personal_rpg_tool_releases/issues) · [Licença](LICENSE.txt)
 
@@ -19,7 +19,8 @@ O programa foi pensado para o leitor de tela desde o começo. Tudo é feito pelo
 - **Um monstro, várias cópias.** Vai colocar cinco guardas na luta? Abra a ficha do Guarda e aperte Alt + Seta Cima para cada cópia. O programa cria Guarda 2, Guarda 3 e assim por diante, e você controla a vida e os recursos de cada um separadamente. Quando um cair, Alt + Seta Baixo tira a cópia da mesa. A ficha original não muda.
 - **Todo o combate aberto ao mesmo tempo.** Personagens, NPCs e monstros ficam em guias, e Alt + Setas Esquerda e Direita passa de um para o outro.
 - **Dano e cura na hora.** Na linha da vida, aperte Menos, digite o dano e confirme. O programa faz a conta e fala o resultado.
-- **Iniciativa e notas rápidas.** Alt + N cria uma ficha nova na hora, boa para a ordem de iniciativa.
+- **Iniciativa pronta em segundos.** Na guia Iniciativas, digite o nome e a rolagem de cada um. O programa monta a ordem do maior para o menor e desempata sozinho.
+- **Mais de uma campanha.** Guarde cada batalha com o seu nome, como "Cerco ao castelo", e troque entre elas com Alt + Setas.
 - **Encontros prontos.** Salve todas as fichas abertas em um conjunto, com o nome do RPG, da sessão ou do encontro. Depois, abra tudo de uma vez, com as cópias e na mesma ordem.
 
 ## Para jogadores
@@ -39,6 +40,12 @@ O programa foi pensado para o leitor de tela desde o começo. Tudo é feito pelo
 - Resultado falado com o total e o valor de cada dado. Acima de 20 dados, fala o total e quantos foram somados.
 - Um som para cada dado, espalhados da esquerda para a direita.
 - Histórico das últimas 50 rolagens.
+
+### Iniciativas
+
+- Lista do maior para o menor, montada conforme você rola, com modificadores, como `1d20+2`.
+- Empate rolado de novo automaticamente.
+- Mudança manual da ordem, e várias batalhas salvas com nome.
 
 ### Matemática rápida
 
@@ -84,11 +91,11 @@ Na primeira vez, o Windows pode avisar que não conhece o programa. Para abrir, 
 | Tecla | O que faz |
 | :--- | :--- |
 | F1 | Abre a ajuda com todos os comandos |
-| Alt + 1, Alt + 2, Alt + 3, Alt + 4 | Vai para Fichas, Dados, Anotações ou Calculadora |
+| Alt + 1 até Alt + 5 | Vai para Fichas, Dados, Anotações, Calculadora ou Iniciativas |
 | Ctrl + O | Abre uma ficha de um arquivo `.txt` |
-| Alt + N | Cria uma ficha, ou um conjunto na guia Anotações |
+| Alt + N | Cria uma ficha, um conjunto na guia Anotações ou uma batalha na guia Iniciativas |
 | Setas Cima e Baixo | Passa pelas linhas da ficha |
-| Alt + Setas Esquerda e Direita | Troca de ficha, ou de conjunto na guia Anotações |
+| Alt + Setas Esquerda e Direita | Troca de ficha, de conjunto de anotações ou de batalha |
 | Alt + Seta Cima | Cria uma cópia numerada da ficha |
 | Espaço | Busca uma palavra na ficha |
 | Enter | Edita a linha, rola os dados na guia Dados ou faz a conta na Calculadora |
