@@ -1,6 +1,6 @@
 # Personal RPG Tool (PRT)
 
-**Menos burocracia e mais jogo: fichas, dados e anotações de RPG de mesa em um programa só, para mestres e jogadores, feito para ser usado com leitor de tela.**
+**Menos burocracia e mais jogo: fichas, dados, anotações e calculadora para RPG de mesa em um programa só, para mestres e jogadores, feito para ser usado com leitor de tela.**
 
 [**Baixar a versão mais recente**](https://github.com/orvarit/personal_rpg_tool_releases/releases/latest) · [Relatar um problema](https://github.com/orvarit/personal_rpg_tool_releases/issues) · [Licença](LICENSE.txt)
 
@@ -46,6 +46,12 @@ O programa foi pensado para o leitor de tela desde o começo. Tudo é feito pelo
 - Se a linha tiver mais de um número, o programa pergunta qual você quer mudar.
 - Aceita expressões, como `100/2`, decimais, como `2,5`, e números grandes, como `6.320`.
 
+### Calculadora
+
+- Digite a conta inteira, como `(2+3)*4`, e ouça o resultado. Um sinal continua a partir dele.
+- Porcentagem, potência, raiz quadrada, arredondamento para baixo e para cima, e memória.
+- Histórico das últimas 50 contas.
+
 ### Anotações
 
 - Anotações curtas ou longas, em conjuntos com o nome que você escolher, como "Quest da torre" ou "Receita do bolo de arroz".
@@ -60,6 +66,7 @@ O programa foi pensado para o leitor de tela desde o começo. Tudo é feito pelo
 
 ### Programa
 
+- Sons curtos e discretos para navegar, confirmar, cancelar, salvar e avisar erros.
 - Ajuda completa no F1, com cada comando explicado linha por linha.
 - Atualização automática: o programa avisa quando há versão nova, mostra as novidades, baixa e instala sozinho.
 - Seus arquivos ficam na pasta do programa, que pode ser levada em um pendrive.
@@ -77,14 +84,14 @@ Na primeira vez, o Windows pode avisar que não conhece o programa. Para abrir, 
 | Tecla | O que faz |
 | :--- | :--- |
 | F1 | Abre a ajuda com todos os comandos |
-| Alt + 1, Alt + 2, Alt + 3 | Vai para Fichas, Dados ou Anotações |
+| Alt + 1, Alt + 2, Alt + 3, Alt + 4 | Vai para Fichas, Dados, Anotações ou Calculadora |
 | Ctrl + O | Abre uma ficha de um arquivo `.txt` |
 | Alt + N | Cria uma ficha, ou um conjunto na guia Anotações |
 | Setas Cima e Baixo | Passa pelas linhas da ficha |
 | Alt + Setas Esquerda e Direita | Troca de ficha, ou de conjunto na guia Anotações |
 | Alt + Seta Cima | Cria uma cópia numerada da ficha |
 | Espaço | Busca uma palavra na ficha |
-| Enter | Edita a linha, ou rola os dados na guia Dados |
+| Enter | Edita a linha, rola os dados na guia Dados ou faz a conta na Calculadora |
 | Mais, Menos e Igual | Soma, subtrai ou troca um número da linha |
 | Ctrl + S | Salva |
 
