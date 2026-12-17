@@ -4,6 +4,7 @@ projects/
 encounters/
 notes/
 initiatives/
+settings/
 prt_update/
 *.rpgsession
 *.rpgset

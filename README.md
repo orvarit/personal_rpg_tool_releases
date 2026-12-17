@@ -35,11 +35,13 @@ O programa foi pensado para o leitor de tela desde o começo. Tudo é feito pelo
 
 ### Dados
 
-- Rolagem de d4, d6, d8, d10, d12, d20 e d100, com até 100 dados de uma vez e modificador.
+- Rolagem de d4, d6, d8, d10, d12, d20 e d100, com até 100 dados de uma vez e modificador. O limite pode subir até 1000 nas Configurações.
 - Campo para digitar a rolagem inteira, como `14d12+24` ou `2d6+1d4+3`.
 - Resultado falado com o total e o valor de cada dado. Acima de 20 dados, fala o total e quantos foram somados.
 - Um som para cada dado, espalhados da esquerda para a direita.
 - Histórico das últimas 50 rolagens.
+- Rolagem manual, opcional: segure Enter para chacoalhar os dados e solte para rolar.
+- As rolagens podem ser anunciadas por uma voz SAPI do computador, e transmitidas para outro dispositivo, como um cabo virtual de uma chamada.
 
 ### Iniciativas
 
@@ -58,6 +60,7 @@ O programa foi pensado para o leitor de tela desde o começo. Tudo é feito pelo
 - Digite a conta inteira, como `(2+3)*4`, e ouça o resultado. Um sinal continua a partir dele.
 - Porcentagem, potência, raiz quadrada, arredondamento para baixo e para cima, e memória.
 - Histórico das últimas 50 contas.
+- Modo calculadora de bolso, opcional, que faz a conta na ordem em que foi digitada.
 
 ### Anotações
 
@@ -73,6 +76,7 @@ O programa foi pensado para o leitor de tela desde o começo. Tudo é feito pelo
 
 ### Programa
 
+- Configurações no Alt + 0: saída de som, o que transmitir para ela, voz e fala dos dados, tempo de suspense, rolagem manual e calculadora de bolso.
 - Sons curtos e discretos para navegar, confirmar, cancelar, salvar e avisar erros.
 - Ajuda completa no F1, com cada comando explicado linha por linha.
 - Atualização automática: o programa avisa quando há versão nova, mostra as novidades, baixa e instala sozinho.
@@ -92,6 +96,7 @@ Na primeira vez, o Windows pode avisar que não conhece o programa. Para abrir, 
 | :--- | :--- |
 | F1 | Abre a ajuda com todos os comandos |
 | Alt + 1 até Alt + 5 | Vai para Fichas, Dados, Anotações, Calculadora ou Iniciativas |
+| Alt + 0 | Abre as Configurações |
 | Ctrl + O | Abre uma ficha de um arquivo `.txt` |
 | Alt + N | Cria uma ficha, um conjunto na guia Anotações ou uma batalha na guia Iniciativas |
 | Setas Cima e Baixo | Passa pelas linhas da ficha |
