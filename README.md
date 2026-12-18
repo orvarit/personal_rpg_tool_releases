@@ -4,7 +4,7 @@
 
 [**Baixar a versão mais recente**](https://github.com/orvarit/personal_rpg_tool_releases/releases/latest) · [Relatar um problema](https://github.com/orvarit/personal_rpg_tool_releases/issues) · [Licença](LICENSE.txt)
 
-Gratuito, em português, para Windows de 64 bits. Não precisa de instalação.
+Gratuito, em português, inglês e espanhol, para Windows de 64 bits. Não precisa de instalação.
 
 ## O que é
 
@@ -76,6 +76,7 @@ O programa foi pensado para o leitor de tela desde o começo. Tudo é feito pelo
 
 ### Programa
 
+- Programa inteiro em português, inglês e espanhol. O idioma é escolhido na primeira abertura, e muda a qualquer momento nas Configurações. Correções nas traduções chegam sozinhas, sem precisar atualizar o programa.
 - Configurações no Alt + 0: saída de som, o que transmitir para ela, voz e fala dos dados, tempo de suspense, rolagem manual e calculadora de bolso.
 - Sons curtos e discretos para navegar, confirmar, cancelar, salvar e avisar erros.
 - Ajuda completa no F1, com cada comando explicado linha por linha.
