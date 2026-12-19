@@ -77,8 +77,8 @@ O programa foi pensado para o leitor de tela desde o começo. Tudo é feito pelo
 ### Programa
 
 - Programa inteiro em português, inglês e espanhol. O idioma é escolhido na primeira abertura, e muda a qualquer momento nas Configurações. Correções nas traduções chegam sozinhas, sem precisar atualizar o programa.
-- Configurações no Alt + 0: saída de som, o que transmitir para ela, voz e fala dos dados, tempo de suspense, rolagem manual e calculadora de bolso.
-- Sons curtos e discretos para navegar, confirmar, cancelar, salvar e avisar erros.
+- Configurações no Alt + 0: saída de som, o que transmitir para ela, voz e fala dos dados, tempo de suspense, rolagem manual, calculadora de bolso e sons de digitação.
+- Sons curtos e discretos para navegar, confirmar, cancelar, salvar e avisar erros. Escrever nas fichas e nas anotações soa como uma caneta no papel, e dá para desligar.
 - Ajuda completa no F1, com cada comando explicado linha por linha.
 - Atualização automática: o programa avisa quando há versão nova, mostra as novidades, baixa e instala sozinho.
 - Seus arquivos ficam na pasta do programa, que pode ser levada em um pendrive.
